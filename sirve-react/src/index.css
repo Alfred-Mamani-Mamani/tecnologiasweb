@@ -1,0 +1,36 @@
+:root {
+  --sirve-green-dark: #1b3832;
+  --sirve-green-light: #e8f0ec;
+  --sirve-accent: #d95d39;
+  --sirve-accent-hover: #b84726;
+}
+body {
+  background-color: #f7f9f8;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #2d3748;
+}
+.navbar-sirve { background-color: #ffffff; border-bottom: 1px solid #e2e8f0; }
+.btn-sirve-accent { background-color: var(--sirve-accent); color: white; font-weight: 600; border-radius: 8px; padding: 0.5rem 1.2rem; border: none; transition: all 0.3s ease; }
+.btn-sirve-accent:hover { background-color: var(--sirve-accent-hover); color: white; }
+.btn-sirve-primary { background-color: var(--sirve-green-dark); color: white; font-weight: 600; padding: 0.75rem 1.5rem; border-radius: 8px; border: none; }
+.btn-sirve-primary:hover { background-color: #122622; color: white; }
+.hero-diario, .dashboard-header { background: linear-gradient(135deg, #1b3832 0%, #0d1f1c 100%); color: white; padding: 2.8rem 0; border-bottom: 4px solid var(--sirve-accent); }
+.ticker-bar { background-color: #0f2420; color: #f8f9fa; font-size: 0.9rem; padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.card-noticia, .card-sirve { background: white; border: none; border-radius: 12px; box-shadow: 0 4px 18px rgba(0,0,0,0.05); transition: transform 0.25s ease; }
+.card-noticia:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+.card-header-sirve { background-color: var(--sirve-green-dark); color: white; font-weight: 700; padding: 1rem 1.25rem; border: none; }
+.badge-fuente { font-size: 0.75rem; padding: 0.35rem 0.65rem; border-radius: 20px; }
+.badge-senapred { background-color: #dc3545; color: white; }
+.badge-mop { background-color: #0d6efd; color: white; }
+.badge-muni { background-color: #198754; color: white; }
+.badge-alerta { background-color: #fd7e14; color: white; }
+.legal-banner { background-color: #e2ede3; border-radius: 12px; padding: 1.5rem; border-left: 5px solid var(--sirve-green-dark); }
+.hero-left { background: linear-gradient(135deg, #1b3832 0%, #0d1f1c 100%); min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between; padding: 4rem; color: white; }
+.hero-title { font-size: 2.8rem; font-weight: 800; line-height: 1.15; }
+.hero-title span { color: var(--sirve-accent); font-style: italic; }
+.form-container { max-width: 520px; width: 100%; margin: auto; padding: 2.5rem; background: white; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+.report-card { border-left: 5px solid var(--sirve-accent); transition: transform 0.2s ease; }
+.img-evidencia { max-height: 220px; object-fit: cover; border-radius: 8px; }
+.badge-pendiente { background-color: #f59e0b; color: #ffffff; }
+.badge-proceso { background-color: #2563eb; color: #ffffff; }
+.badge-resuelto { background-color: #10b981; color: #ffffff; }
