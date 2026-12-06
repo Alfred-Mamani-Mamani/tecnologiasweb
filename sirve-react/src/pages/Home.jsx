@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { supabase } from '../supabase';
+import MapaInteractivo from '../components/MapaInteractivo';
 
 const NOTICIAS_RESPALDO = [
   {
@@ -185,6 +186,29 @@ export default function Home() {
       </div>
 
       <main className="container my-5">
+        {/* Mapa Público de Consulta en Tiempo Real */}
+<div className="card border-0 shadow-sm rounded-4 p-3 p-md-4 mb-4 bg-white">
+  <div className="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+    <div>
+      <h5 className="fw-bold text-dark m-0">
+        <i className="bi bi-map-fill text-danger me-2"></i>
+        Mapa Regional de Incidentes Activos (Acceso Público)
+      </h5>
+      <small className="text-muted">
+        Visualiza en tiempo real los reportes geolocalizados en Tarapacá. Inicia sesión para publicar o gestionar alertas.
+      </small>
+    </div>
+    <Link to="/reportes" className="btn btn-outline-danger btn-sm fw-bold">
+      <i className="bi bi-plus-circle me-1"></i> Reportar Incidente
+    </Link>
+  </div>
+
+  <MapaInteractivo
+    reportes={reportes}
+    puntoSeleccionado={null}
+    onSeleccionarPunto={() => {}}
+  />
+</div>
         <div className="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3 bg-white p-3 rounded-4 shadow-sm border">
           <div>
             <h5 className="fw-bold m-0 text-dark">
